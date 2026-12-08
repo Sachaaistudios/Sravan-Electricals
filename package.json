@@ -1,0 +1,13 @@
+{
+  "name": "sravan-electricals",
+  "private": true,
+  "scripts": {
+    "start": "node tools/serve.js"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sravan Electricals | Wires, Switches, Fans, Lighting &amp; Switchgear</title>
+  <meta name="description" content="Shop wires and cables, switches, fans, lighting, switchgear and appliances from Sravan Electricals.">
+  <meta name="theme-color" content="#17181a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2317181a'/%3E%3Cpath d='M18 4 7 18h7l-1 10 12-15h-8z' fill='%23d9a273'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <div class="topbar">
+    <div class="wrap">
+      <span id="topNote"></span>
+      <nav aria-label="Help">
+        <a href="#/quote">Bulk &amp; project orders</a>
+        <a href="#/contact">Contact us</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wrap header-row">
+      <button class="icon-btn menu-btn" data-action="menu" aria-label="Open menu" aria-expanded="false"></button>
+      <a class="logo" href="#/" aria-label="Sravan Electricals home">
+        <span class="logo-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M18 3 7 18h7l-1 11 12-16h-8z"/></svg></span>
+        <span class="logo-text"><b>Sravan</b><small>Electricals</small></span>
+      </a>
+      <form class="search" id="searchForm" role="search">
+        <input id="searchInput" type="search" placeholder="Search wires, fans, switches, MCBs…" aria-label="Search products" autocomplete="off">
+        <button type="submit">Search</button>
+      </form>
+      <div class="header-actions">
+        <a class="icon-btn" href="#/wishlist" aria-label="Wishlist" id="wishBtn"></a>
+        <button class="icon-btn" data-action="open-cart" aria-label="Open cart" id="cartBtn"></button>
+      </div>
+    </div>
+    <nav class="catnav" aria-label="Categories"><div class="wrap" id="catNav"></div></nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <div class="scrim" data-action="close" hidden></div>
+  <aside class="drawer drawer-cart" id="cartDrawer" aria-label="Shopping cart" inert></aside>
+  <aside class="drawer drawer-menu" id="menuDrawer" aria-label="Menu" inert></aside>
+  <button class="to-top" id="toTop" data-action="top" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" hidden></a>
+
+  <script src="js/config.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
